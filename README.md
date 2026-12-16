@@ -8,7 +8,7 @@ key from power measurements, at what point during training does it learn the
 features that make the attack work?
 
 **To understand the ideas, read the guide:
-[qwertylab.dev/guides/feature-emergence](https://qwertylab.dev/guides/feature-emergence/).**
+[teravon.org/guides/feature-emergence](https://teravon.org/guides/feature-emergence/).**
 It explains side channels, masking, the datasets, the networks and the attack
 from scratch. This repository holds the code, data pointers and notebooks
 behind it; this README covers only how to run them.
@@ -37,12 +37,12 @@ e.g. `python analysis/01_the_data.py`.
 
 | Script | Produces | Guide chapter |
 |--------|----------|---------------|
-| `analysis/01_the_data.py` | traces, dataset statistics, SNR | [Datasets](https://qwertylab.dev/guides/feature-emergence/05-the-datasets/), [SNR](https://qwertylab.dev/guides/feature-emergence/06-where-the-key-leaks/) |
-| `analysis/02_the_models.py` | model summaries, weight heatmaps | [Network](https://qwertylab.dev/guides/feature-emergence/07-the-network/), [Training](https://qwertylab.dev/guides/feature-emergence/08-training-and-checkpoints/) |
-| `analysis/03_the_attack.py` | prediction, evidence progress, key ranking, guessing entropy | [Scoring the attack](https://qwertylab.dev/guides/feature-emergence/09-scoring-the-attack/) |
-| `analysis/04_perceived_information.py` | Perceived Information per epoch | [Perceived Information](https://qwertylab.dev/guides/feature-emergence/10-perceived-information/) |
-| `analysis/05_traces_to_ge1.py` | traces to GE=1 on ASCADr, ESHARD and CHES_CTF | [How many traces](https://qwertylab.dev/guides/feature-emergence/09b-how-many-traces/) |
-| `analysis/06_learning_evidence.py` | PI and P(true value) per epoch; one trace early vs late | [What changes during learning](https://qwertylab.dev/guides/feature-emergence/09c-what-learning-changes/) |
+| `analysis/01_the_data.py` | traces, dataset statistics, SNR | [Datasets](https://teravon.org/guides/feature-emergence/05-the-datasets/), [SNR](https://teravon.org/guides/feature-emergence/06-where-the-key-leaks/) |
+| `analysis/02_the_models.py` | model summaries, weight heatmaps | [Network](https://teravon.org/guides/feature-emergence/07-the-network/), [Training](https://teravon.org/guides/feature-emergence/08-training-and-checkpoints/) |
+| `analysis/03_the_attack.py` | prediction, evidence progress, key ranking, guessing entropy | [Scoring the attack](https://teravon.org/guides/feature-emergence/09-scoring-the-attack/) |
+| `analysis/04_perceived_information.py` | Perceived Information per epoch | [Perceived Information](https://teravon.org/guides/feature-emergence/10-perceived-information/) |
+| `analysis/05_traces_to_ge1.py` | traces to GE=1 on ASCADr, ESHARD and CHES_CTF | [How many traces](https://teravon.org/guides/feature-emergence/09b-how-many-traces/) |
+| `analysis/06_learning_evidence.py` | PI and P(true value) per epoch; one trace early vs late | [What changes during learning](https://teravon.org/guides/feature-emergence/09c-what-learning-changes/) |
 
 Scripts `01`–`04` are also notebooks (Jupytext percent format), executed and
 committed in [`notebooks/`](notebooks/README.md). After editing one of them,

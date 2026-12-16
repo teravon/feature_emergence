@@ -2,7 +2,7 @@
 # # Exploring the data
 #
 # This notebook accompanies two chapters of the guide
-# ([the datasets](https://qwertylab.dev/guides/feature-emergence/05-the-datasets/), [the SNR](https://qwertylab.dev/guides/feature-emergence/06-where-the-key-leaks/)). The chapters give the
+# ([the datasets](https://teravon.org/guides/feature-emergence/05-the-datasets/), [the SNR](https://teravon.org/guides/feature-emergence/06-where-the-key-leaks/)). The chapters give the
 # orientation; here we actually
 # open the files and look at the numbers.
 #

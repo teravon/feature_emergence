@@ -2,7 +2,7 @@
 # # The attack
 #
 # This notebook accompanies the guide chapter
-# [How a key byte is recovered](https://qwertylab.dev/guides/feature-emergence/09-scoring-the-attack/). The chapter explains the ideas; here we load a
+# [How a key byte is recovered](https://teravon.org/guides/feature-emergence/09-scoring-the-attack/). The chapter explains the ideas; here we load a
 # trained model and actually recover a key byte.
 #
 # We answer four questions:
@@ -62,7 +62,7 @@ print(f"correct key byte: 0x{dataset.correct_key_attack:02x}")
 # The attacker is not empty-handed. In this attack — as in most side-channel
 # attacks — the **plaintext is known**: it was sent to the device in the
 # clear, and the datasets store it next to every trace
-# ([the datasets chapter](https://qwertylab.dev/guides/feature-emergence/05-the-datasets/)). The key, on the other hand, never
+# ([the datasets chapter](https://teravon.org/guides/feature-emergence/05-the-datasets/)). The key, on the other hand, never
 # leaves the chip.
 #
 # One key byte has 256 possible values, so the attacker can simply enumerate
@@ -100,7 +100,7 @@ for g in [0x00, true_key, 0xFF]:
 # Feed one attack trace to the epoch-100 model. The output is a softmax: a
 # probability for each of the 256 possible S-box output values.
 #
-# Before looking, one reminder from [the masking chapter](https://qwertylab.dev/guides/feature-emergence/04-masking/):
+# Before looking, one reminder from [the masking chapter](https://teravon.org/guides/feature-emergence/04-masking/):
 # ASCADr is **masked**. At any instant, the value flowing through the S-box is
 # `Sbox[plaintext ⊕ key] ⊕ mask`, randomized by a fresh mask per trace. The
 # unmasked value is only recovered *statistically, over many traces* — so we
