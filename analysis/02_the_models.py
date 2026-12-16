@@ -2,7 +2,7 @@
 # # The models
 #
 # This notebook accompanies two chapters of the guide
-# ([the network](https://teravon.org/guides/feature-emergence/07-the-network/), [training](https://teravon.org/guides/feature-emergence/08-training-and-checkpoints/)). The
+# ([the network](https://teravon.org/guides/feature-emergence/07-the-network/), [training](https://teravon.org/guides/feature-emergence/08-training-and-generalization/)). The
 # chapters explain the ideas; here we build the
 # networks, look inside a trained checkpoint, and load it back into a model.
 #
@@ -201,7 +201,7 @@ print("loaded:", CKPT.name, "(weights after epoch 100)")
 # %% [markdown]
 # The network now behaves exactly like the trained model of epoch 100 — same
 # weights, same predictions. What it *does* with a trace is the subject of
-# [How a key byte is recovered](https://teravon.org/guides/feature-emergence/09-scoring-the-attack/).
+# [How a key byte is recovered](https://teravon.org/guides/feature-emergence/09-from-probabilities-to-the-key/).
 #
 # ## Takeaways
 #

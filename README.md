@@ -38,11 +38,11 @@ e.g. `python analysis/01_the_data.py`.
 | Script | Produces | Guide chapter |
 |--------|----------|---------------|
 | `analysis/01_the_data.py` | traces, dataset statistics, SNR | [Datasets](https://teravon.org/guides/feature-emergence/05-the-datasets/), [SNR](https://teravon.org/guides/feature-emergence/06-where-the-key-leaks/) |
-| `analysis/02_the_models.py` | model summaries, weight heatmaps | [Network](https://teravon.org/guides/feature-emergence/07-the-network/), [Training](https://teravon.org/guides/feature-emergence/08-training-and-checkpoints/) |
-| `analysis/03_the_attack.py` | prediction, evidence progress, key ranking, guessing entropy | [Scoring the attack](https://teravon.org/guides/feature-emergence/09-scoring-the-attack/) |
+| `analysis/02_the_models.py` | model summaries, weight heatmaps | [Network](https://teravon.org/guides/feature-emergence/07-the-network/), [Training](https://teravon.org/guides/feature-emergence/08-training-and-generalization/) |
+| `analysis/03_the_attack.py` | prediction, evidence progress, key ranking, guessing entropy | [From probabilities to the key](https://teravon.org/guides/feature-emergence/09-from-probabilities-to-the-key/) |
 | `analysis/04_perceived_information.py` | Perceived Information per epoch | [Perceived Information](https://teravon.org/guides/feature-emergence/10-perceived-information/) |
-| `analysis/05_traces_to_ge1.py` | traces to GE=1 on ASCADr, ESHARD and CHES_CTF | [How many traces](https://teravon.org/guides/feature-emergence/09b-how-many-traces/) |
-| `analysis/06_learning_evidence.py` | PI and P(true value) per epoch; one trace early vs late | [What changes during learning](https://teravon.org/guides/feature-emergence/09c-what-learning-changes/) |
+| `analysis/05_traces_to_ge1.py` | traces to GE=1 on ASCADr, ESHARD and CHES_CTF | [From probabilities to the key](https://teravon.org/guides/feature-emergence/09-from-probabilities-to-the-key/) |
+| `analysis/06_learning_evidence.py` | PI and P(true value) per epoch; one trace early vs late | [Perceived information](https://teravon.org/guides/feature-emergence/10-perceived-information/) |
 
 Scripts `01`–`04` are also notebooks (Jupytext percent format), executed and
 committed in [`notebooks/`](notebooks/README.md). After editing one of them,

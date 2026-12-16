@@ -2,7 +2,7 @@
 # # The attack
 #
 # This notebook accompanies the guide chapter
-# [How a key byte is recovered](https://teravon.org/guides/feature-emergence/09-scoring-the-attack/). The chapter explains the ideas; here we load a
+# [How a key byte is recovered](https://teravon.org/guides/feature-emergence/09-from-probabilities-to-the-key/). The chapter explains the ideas; here we load a
 # trained model and actually recover a key byte.
 #
 # We answer four questions:
